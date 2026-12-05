@@ -20,7 +20,7 @@
     "postupdate": "bower update"
   },
   "dependencies": {
-    "koa": "~0",
+    "koa": "~3",
     "koa-route": "~2",
     "koa-logger": "~1",
     "koa-send": "~1",
@@ -30,8 +30,8 @@
     "co-body": "~1",
     "co-mongo": "~0",
     "co-request": "~0",
-    "lodash": "~2",
-    "ws": "~0",
+    "lodash": "~4",
+    "ws": "~8",
     "forever": "~0",
     "bower": "~1",
     "grunt-cli": "~0"
@@ -43,7 +43,7 @@
     "grunt-nodemon": "~0",
     "grunt-concurrent": "~1",
     "grunt-mocha-test": "~0",
-    "grunt-karma": "~0",
+    "grunt-karma": "~4",
     "karma-jasmine": "~0",
     "karma-phantomjs-launcher": "~0",
     "supertest": "~0",
